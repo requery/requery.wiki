@@ -71,3 +71,7 @@ For async operations we recommend using [RxJava](https://github.com/ReactiveX/Rx
 ###Example project
 
 See the [requery-android/example](https://github.com/requery/requery/tree/master/requery-android/example) project for a working example.
+
+###Logging
+
+Use `databaseSource.setLoggingEnabled(true);` to enable sql statements and entity operations output to the ADB log. 

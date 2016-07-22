@@ -61,3 +61,31 @@ AbstractUser          |  class       |  User
 BaseUser              |  class       |  User
 User                  |  interface   |  UserEntity      
 IUser                 |  interface   |  User   
+
+
+### Mapping customization
+
+Use `@Table` and `@Column` to provide more mapping options than what can be defined than using just Classes and fields. These affect both query and table generation.
+
+Table names:
+```java
+@Table(name = "")
+@Entity
+public class Person {
+...
+}
+```
+Column constraints:
+```java
+@Column(name = "_name", length = 32, unique = true, nullable = false)
+String name;
+```
+
+Foreign key constraints:
+```java
+   @ForeignKey(update = ReferentialAction.CASCADE, referencedColumn = "_id")
+   @OneToOne
+   Address getAddress();
+```
+
+See the [javadocs](http://requery.github.io/javadoc/) for complete definitions.

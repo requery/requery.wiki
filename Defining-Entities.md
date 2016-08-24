@@ -88,4 +88,28 @@ Foreign key constraints:
    Address getAddress();
 ```
 
+Indexes:
+```java
+   @Index("weight_index")
+   int getWeight();
+```
+
+Multi-column index:
+```java
+   @Index("name_index")
+   String getFirstName();
+   @Index("name_index")
+   String getLastName();
+```
+
+Multi-column unique index:
+```java
+   @Index("name_index")
+   @Column(unique = true)
+   String getFirstName();
+   @Index("name_index")
+   @Column(unique = true)
+   String getLastName();
+```
+
 See the [javadocs](http://requery.github.io/javadoc/) for complete definitions.

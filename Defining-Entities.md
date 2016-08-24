@@ -75,26 +75,26 @@ public class Person {
 ...
 }
 ```
-Column constraints:
+####Column constraints:
 ```java
 @Column(name = "_name", length = 32, unique = true, nullable = false)
 String name;
 ```
 
-Foreign key constraints:
+####Foreign key constraints:
 ```java
    @ForeignKey(update = ReferentialAction.CASCADE, referencedColumn = "_id")
    @OneToOne
    Address getAddress();
 ```
 
-Indexes:
+####Indexes:
 ```java
    @Index("weight_index")
    int getWeight();
 ```
 
-Multi-column index:
+####Multi-column index:
 ```java
    @Index("name_index")
    String getFirstName();
@@ -102,7 +102,7 @@ Multi-column index:
    String getLastName();
 ```
 
-Multi-column unique index:
+####Multi-column unique index:
 ```java
    @Index("name_index")
    @Column(unique = true)

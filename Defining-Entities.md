@@ -67,7 +67,7 @@ IUser                 |  interface   |  User
 
 Use `@Table` and `@Column` to provide more mapping options than what can be defined than using just Classes and fields. These affect both query and table generation.
 
-Table names:
+####Table names:
 ```java
 @Table(name = "")
 @Entity

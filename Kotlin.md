@@ -60,3 +60,7 @@ dependencies {
     apt 'io.requery:requery-processor:<latestVersion>' 
 }
 ```
+
+###Examples
+
+A full android example project is available [here](https://github.com/requery/requery/tree/master/requery-android/example-kotlin)

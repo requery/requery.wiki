@@ -1,20 +1,11 @@
 Annotation processing takes a few steps to setup correctly in gradle.
 
-**Which plugin to use?**
+**Which configuration to use?**
 
-For Android projects use [android-apt](https://bitbucket.org/hvisser/android-apt):
+For Android projects use `annotationProcessor` configuration that is part of the Android Gradle plugin (2.2 and later) when specifying the requery-processor dependency.
 
 ```gradle
-buildscript {
-    repositories {
-        jcenter()
-    }
-    dependencies {
-        classpath 'com.neenbedankt.gradle.plugins:android-apt:1.8'
-    }
-}
-
-apply plugin: 'com.neenbedankt.android-apt'
+annotationProcessor 'io.requery:requery-processor:1.0.0'
 ```
 
 For Java projects use [gradle-apt-plugin](https://github.com/tbroyer/gradle-apt-plugin):
@@ -32,6 +23,10 @@ buildscript {
 }
 
 apply plugin: `net.ltgt.apt`
+dependencies {
+...
+    apt 'io.requery:requery-processor:<version>'
+}
 ```
 
 For Kotlin projects use kapt and be sure to set `generateStubs` to true:
@@ -60,7 +55,7 @@ Note the need for plugins for proper annotation processing may get addressed in 
 You can use `provided` scope on an annotation processor dependency in gradle like so:
 
 ```gradle
-provided 'io.requery:requery-processor:1.0-SNAPSHOT'
+provided 'io.requery:requery-processor:1.0'
 ```
 
 This works and the processor will run and generate source files. However there are problems:

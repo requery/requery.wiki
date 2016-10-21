@@ -33,7 +33,7 @@ For Kotlin projects use kapt and be sure to set `generateStubs` to true:
 
 ```gradle
 buildscript {
-    ext.kotlin_version = '1.0.1-2'
+    ext.kotlin_version = '1.0.4'
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     }

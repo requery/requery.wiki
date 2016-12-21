@@ -55,7 +55,7 @@ Note the need for plugins for proper annotation processing may get addressed in 
 You can use `provided` scope on an annotation processor dependency in gradle like so:
 
 ```gradle
-provided 'io.requery:requery-processor:1.0'
+provided 'io.requery:requery-processor:1.1.0'
 ```
 
 This works and the processor will run and generate source files. However there are problems:

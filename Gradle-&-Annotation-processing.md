@@ -5,7 +5,7 @@ Annotation processing takes a few steps to setup correctly in gradle.
 For Android projects use `annotationProcessor` configuration that is part of the Android Gradle plugin (2.2 and later) when specifying the requery-processor dependency.
 
 ```gradle
-annotationProcessor 'io.requery:requery-processor:1.0.0'
+annotationProcessor 'io.requery:requery-processor:1.1.0'
 ```
 
 For Java projects use [gradle-apt-plugin](https://github.com/tbroyer/gradle-apt-plugin):

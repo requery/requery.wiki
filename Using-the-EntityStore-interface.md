@@ -33,7 +33,15 @@ In addition to the core SQL `EntityDataStore` implementation there are two provi
 Creating a [SingleEntityStore](http://requery.github.io/javadoc/io/requery/rx/SingleEntityStore.html):
 
 ```java
-SingleEntityStore dataStore = RxSupport.toReactiveStore(new EntityDataStore<Persistable>(configuration));
+SingleEntityStore<Persistable> dataStore = RxSupport.toReactiveStore(new EntityDataStore<Persistable>(configuration));
+```
+
+##RxJava 2.0
+
+Creating a [ReactiveEntityStore](http://requery.github.io/javadoc/io/requery/reactivex/ReactiveEntityStore.html):
+
+```java
+ReactiveEntityStore<Persistable> dataStore = ReactiveSupport.toReactiveStore(new EntityDataStore<Persistable>(configuration));
 ```
 
 ##Java 8

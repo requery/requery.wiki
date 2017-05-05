@@ -84,7 +84,7 @@ Find phone numbers belonging to a particular person:
 data.select(Phone.class).where(Phone.OWNER.eq(person)).get()
 ```
 
-###Result
+### Result
 
 [Result](http://requery.github.io/javadoc/io/requery/query/Result.html) is a powerful container class which you can use to consume the results of query. Below are some of the common operations you can use on this type:
 

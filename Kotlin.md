@@ -1,4 +1,4 @@
-###Overview
+### Overview
 The kotlin module provides an alternate query and storage interface that takes advantage of Kotlin specific language features. These include property references, infix functions, operator functions and more.
 
 To use these features use `KotlinEntityDataStore` instead of `EntityDataStore`. 
@@ -8,7 +8,7 @@ val configuration = KotlinConfiguration(dataSource = dataSource, model = Models.
 val data = KotlinEntityDataStore(configuration)
 ```
 
-###Query:
+### Query:
 ```kotlin
 data.invoke {
     val result = select(Person::class) where (Person::name eq "Bob") limit 5
@@ -16,7 +16,7 @@ data.invoke {
 }
 ```
 
-###Entities:
+### Entities:
 
 In Kotlin entity definitions can be created from interface classes with properties or from immutable data classes.
 Example: (note the get prefix on annotations, note the `Persistable` marker interface is required to use property references in queries)
@@ -47,7 +47,7 @@ interface Person : Persistable {
 }
 ```
 
-###Setup
+### Setup
 
 1. Add the apt gradle plug-in to your build as described [here](https://github.com/requery/requery/wiki/Gradle-&-Annotation-processing)
 2. Add the requery dependencies to your app build.gradle file:
@@ -61,6 +61,6 @@ dependencies {
 }
 ```
 
-###Examples
+### Examples
 
 A full android example project is available [here](https://github.com/requery/requery/tree/master/requery-android/example-kotlin)

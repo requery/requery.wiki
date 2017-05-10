@@ -19,7 +19,7 @@ data.invoke {
 ### Entities:
 
 In Kotlin entity definitions can be created from interface classes with properties or from immutable data classes.
-Example: (note the get prefix on annotations.
+Example: (note the get prefix on annotations)
 
 ```kotlin
 @Entity

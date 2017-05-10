@@ -19,7 +19,8 @@ data.invoke {
 ### Entities:
 
 In Kotlin entity definitions can be created from interface classes with properties or from immutable data classes.
-Example: (note the get prefix on annotations, note the `Persistable` marker interface is required to use property references in queries)
+Example: (note the get prefix on annotations.
+
 ```kotlin
 @Entity
 interface Person : Persistable {
@@ -46,6 +47,30 @@ interface Person : Persistable {
     var homepage: URL
 }
 ```
+
+Data class example:
+
+```kotlin
+@Entity
+data class Person constructor (
+
+    @get:Key
+    var id: Int,
+    var name: String,
+    var email: String,
+    var birthday: Date,
+    var age: Int,
+
+    var about: String,
+
+    @get:Column(unique = true)
+    val uuid: UUID,
+    val homepage: URL,
+    val picture: String
+)
+```
+
+Note data classes are subject to same restrictions as [immutable types](https://github.com/requery/requery/wiki/Immutable-types)
 
 ### Setup
 

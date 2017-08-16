@@ -100,6 +100,6 @@ data.select(Phone.class).where(Phone.OWNER.eq(person)).get()
 
 -`collect(C collection)` retrieves all the elements of the result into the given collection
 
--`toObservable()` converts the query into a RxJava Observable sequence
+-`observable()` converts the query into a RxJava Observable sequence
 
 -`stream()` converts the query into a Java 8 stream

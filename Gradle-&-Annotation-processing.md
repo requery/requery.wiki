@@ -29,19 +29,17 @@ dependencies {
 }
 ```
 
-For Kotlin projects use kapt and be sure to set `generateStubs` to true:
+For Kotlin projects be sure to add the `kotlin-kapt` plugin:
 
 ```gradle
 buildscript {
-    ext.kotlin_version = '1.0.4'
+    ext.kotlin_version = '1.3.11'
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     }
 }
-apply plugin: "kotlin"
-kapt {
-    generateStubs = true
-}
+apply plugin: 'kotlin'
+apply plugin: 'kotlin-kapt'
 dependencies {
 ...
     kapt 'io.requery:requery-processor:<version>'
@@ -55,7 +53,7 @@ Note the need for plugins for proper annotation processing may get addressed in 
 You can use `provided` scope on an annotation processor dependency in gradle like so:
 
 ```gradle
-provided 'io.requery:requery-processor:1.1.0'
+provided 'io.requery:requery-processor:1.5.1'
 ```
 
 This works and the processor will run and generate source files. However there are problems:

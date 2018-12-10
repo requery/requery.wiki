@@ -40,6 +40,7 @@ buildscript {
 }
 apply plugin: 'kotlin'
 apply plugin: 'kotlin-kapt'
+
 dependencies {
 ...
     kapt 'io.requery:requery-processor:<version>'
